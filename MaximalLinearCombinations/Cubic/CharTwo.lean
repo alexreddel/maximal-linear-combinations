@@ -13,7 +13,7 @@ instead the four cubics
 
 `F₀ = x²y + x²z + y²z`, `F₁ = x³ + yz²`, `F₂ = xy² + y³ + xyz + xz²`, `F₃ = x²y + xy² + xz² + z³`
 
-of Asgarli and Ghioca.  This file proves that they span a good space of dimension four.
+This file proves that they span a good space of dimension four.
 
 By `linear_factor_or_singular` a member that is reducible over the algebraic closure is divisible
 by one of the seven lines over the field, or is singular at all its rational zeros.
