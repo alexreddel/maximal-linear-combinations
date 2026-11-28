@@ -25,6 +25,12 @@ open MaximalLinearCombinations
 
 /-! ## What the proofs depend on -/
 
+#print axioms mainStatement
+#print axioms asgarli_ghioca_conjecture
+#print axioms asgarli_ghioca_conjecture'
+
+/-! The same checks again, now failing unless the list is exactly the three standard axioms. -/
+
 /--
 info: 'MaximalLinearCombinations.mainStatement' depends on axioms: [propext, Classical.choice, Quot.sound]
 -/
